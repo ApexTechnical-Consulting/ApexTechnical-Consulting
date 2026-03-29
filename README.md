@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [Your Name] - Senior Software Engineer | Full Stack Developer | AI & Blockchain Enthusiast
+# 👋 Hi, I'm Gabriel - Senior Software Engineer | Full Stack Developer | AI & Blockchain Enthusiast
 
 Welcome to my GitHub! I'm a passionate **Full Stack Developer**, **AI Innovator**, and **Blockchain Advocate** with a strong commitment to building cutting-edge digital solutions. I specialize in crafting **high-performance web applications**, **AI-powered systems**, and **decentralized blockchain solutions**.
 
