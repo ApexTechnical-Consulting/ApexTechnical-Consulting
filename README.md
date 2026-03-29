@@ -49,9 +49,3 @@ Feel free to connect with me through any of the following platforms:
 - 🐦 Twitter: [@YourTwitterHandle](https://twitter.com/yourhandle)
 
 ---
-
-If you want to try some of my projects locally, follow these steps:
-
-1. **Clone the repo:**
-   ```bash
-   git clone https://github.com/yourusername/your-repo.git
