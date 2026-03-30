@@ -5,7 +5,7 @@
 <h1 align="center">Hi <img src="./emojis/hi.gif" width="28" alt="hi" />, welcome to Apex Technical Consultiong of github.</h1>
 
 ## 🚀 About Me
-I am dedicated to transforming ideas into reality with modern technologies and industry-leading methodologies. From building scalable web apps to developing decentralized blockchain systems and leveraging AI for smarter solutions, my focus is on creating impactful digital products.
+We dedicated to transforming ideas into reality with modern technologies and industry-leading methodologies. From building scalable web apps to developing decentralized blockchain systems and leveraging AI for smarter solutions, my focus is on creating impactful digital products.
 
 - 🧠 **AI**: Leveraging **NLP**, **Machine Learning**, and **Generative AI** to create intelligent applications.
 - 🔗 **Blockchain**: Building decentralized apps (**dApps**), smart contracts, and exploring Web3 technologies.
