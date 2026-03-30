@@ -57,9 +57,9 @@ I am dedicated to transforming ideas into reality with modern technologies and i
 </p> -->
 
 <p align="center">
- <img src="https://github-readme-activity-graph.vercel.app/graph?username=apextechnicalc&theme=react-dark&hide_border=true&hide_title=false&area=true&custom_title=Stella%20Ray’s%20activity%20in%20the%20past%2030%20days"  width="98%" alt="@apextechnicalc's github-readme-streak-stats"/>
+ <img src="https://github-readme-activity-graph.vercel.app/graph?username=apextechnicalc&theme=react-dark&hide_border=true&hide_title=false&area=true&custom_title=Apex%20Technical%20Consulting’s%20activity%20in%20the%20past%2030%20days"  width="98%" alt="@apextechnicalc's github-readme-streak-stats"/>
 </p>
-
+<!-- 
 <p align="center">
      <img width="98%" src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=140&section=footer"/>
-</p>
+</p> -->
