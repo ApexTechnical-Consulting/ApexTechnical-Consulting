@@ -2,15 +2,7 @@
     <img align="right" src="https://komarev.com/ghpvc/?username=apextechnicalc&label=👁️&color=0e75b6&style=flat" alt="apextechnicalc" />
 </div>
 
-<h1 align="center">Hello <img src="./emojis/hi.gif" width="28" alt="hi" />, welcome to Apex Technical Consultiong of github.</h1>
-
-<p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=MV+Boli&weight=800&size=26&duration=3000&pause=500&center=true&random=true&width=970&height=64&lines=LLMs+%26+Gen+AI+%7C+RAG%2C+agents+%26+reasoning;ML+Ops+%26+ML+Systems+%7C+Training%2C+deploy+%26+scale;Python+%26+full-stack+%7C+Ship+AI+from+research+to+production" alt="Typing SVG" />
-</p>
-<p align="center">  
-    <a href="https://github.com/apextechnicalc?tab=achievements"><img src="https://github-trophies.vercel.app/?username=apextechnicalc&theme=onestar&no-frame=true&column=6&row=2"   alt="apextechnicalc"/></a>
-</p>
-
+<h1 align="center">Hi <img src="./emojis/hi.gif" width="28" alt="hi" />, welcome to Apex Technical Consultiong of github.</h1>
 
 ## 🚀 About Me
 I am dedicated to transforming ideas into reality with modern technologies and industry-leading methodologies. From building scalable web apps to developing decentralized blockchain systems and leveraging AI for smarter solutions, my focus is on creating impactful digital products.
@@ -18,6 +10,13 @@ I am dedicated to transforming ideas into reality with modern technologies and i
 - 🧠 **AI**: Leveraging **NLP**, **Machine Learning**, and **Generative AI** to create intelligent applications.
 - 🔗 **Blockchain**: Building decentralized apps (**dApps**), smart contracts, and exploring Web3 technologies.
 - 💻 **Full Stack Development**: Combining cutting-edge frontend and backend technologies to deliver seamless user experiences.
+
+<p align="center">
+    <img src="https://readme-typing-svg.demolab.com?font=MV+Boli&weight=800&size=26&duration=3000&pause=500&center=true&random=true&width=970&height=64&lines=LLMs+%26+Gen+AI+%7C+RAG%2C+agents+%26+reasoning;ML+Ops+%26+ML+Systems+%7C+Training%2C+deploy+%26+scale;Python+%26+full-stack+%7C+Ship+AI+from+research+to+production" alt="Typing SVG" />
+</p>
+<p align="center">  
+    <a href="https://github.com/apextechnicalc?tab=achievements"><img src="https://github-trophies.vercel.app/?username=apextechnicalc&theme=onestar&no-frame=true&column=6&row=2"   alt="apextechnicalc"/></a>
+</p>
 
 <table align="center">
   <tr>
