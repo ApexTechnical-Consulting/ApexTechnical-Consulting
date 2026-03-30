@@ -11,12 +11,12 @@ We dedicated to transforming ideas into reality with modern technologies and ind
 - 🔗 **Blockchain**: Building decentralized apps (**dApps**), smart contracts, and exploring Web3 technologies.
 - 💻 **Full Stack Development**: Combining cutting-edge frontend and backend technologies to deliver seamless user experiences.
 
-<p align="center">
+<!-- <p align="center">
     <img src="https://readme-typing-svg.demolab.com?font=MV+Boli&weight=800&size=26&duration=3000&pause=500&center=true&random=true&width=970&height=64&lines=LLMs+%26+Gen+AI+%7C+RAG%2C+agents+%26+reasoning;ML+Ops+%26+ML+Systems+%7C+Training%2C+deploy+%26+scale;Python+%26+full-stack+%7C+Ship+AI+from+research+to+production" alt="Typing SVG" />
 </p>
 <p align="center">  
     <a href="https://github.com/apextechnicalc?tab=achievements"><img src="https://github-trophies.vercel.app/?username=apextechnicalc&theme=onestar&no-frame=true&column=6&row=2"   alt="apextechnicalc"/></a>
-</p>
+</p> -->
 
 <table align="center">
   <tr>
