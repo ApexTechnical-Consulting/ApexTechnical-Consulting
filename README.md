@@ -2,7 +2,7 @@
     <img align="right" src="https://komarev.com/ghpvc/?username=apextechnicalc&label=👁️&color=0e75b6&style=flat" alt="apextechnicalc" />
 </div>
 
-<h1 align="center">Hello <img src="./emojis/hi.gif" width="28" alt="hi" />, welcome to my corner of github.</h1>
+<h1 align="center">Hello <img src="./emojis/hi.gif" width="28" alt="hi" />, welcome to Apex Technical Consultiong of github.</h1>
 
 <p align="center">
     <img src="https://readme-typing-svg.demolab.com?font=MV+Boli&weight=800&size=26&duration=3000&pause=500&center=true&random=true&width=970&height=64&lines=LLMs+%26+Gen+AI+%7C+RAG%2C+agents+%26+reasoning;ML+Ops+%26+ML+Systems+%7C+Training%2C+deploy+%26+scale;Python+%26+full-stack+%7C+Ship+AI+from+research+to+production" alt="Typing SVG" />
@@ -11,32 +11,13 @@
     <a href="https://github.com/apextechnicalc?tab=achievements"><img src="https://github-trophies.vercel.app/?username=apextechnicalc&theme=onestar&no-frame=true&column=6&row=2"   alt="apextechnicalc"/></a>
 </p>
 
-<ul align="left">
-  <li>
-    &nbsp;<img src="./emojis/seed.gif" width="22" valign="middle" alt="seed" />&nbsp;&nbsp;<b>Digging deeper into</b> efficient fine-tuning (LoRA, QLoRA), fast inference (vLLM), and agentic systems.
-  </li>
-  <li>
-    &nbsp;<img src="./emojis/shake.gif" width="22" valign="middle" alt="shake" />&nbsp;&nbsp;<b>Open to collaborate on</b> AI products that ship, open-source ML, and LLM/agent apps. Hard problems, clear scope, real impact.
-  </li>
-  <li>
-    &nbsp;<img src="./emojis/sos.gif" width="20" valign="middle" alt="sos" />&nbsp;&nbsp;<b>Would love help building</b> the <img src="./emojis/telegram.gif" width="20" valign="middle" alt="telegram" /><a href="https://t.me/DevCollab">DevCollab</a> community on Telegram and <img src="./emojis/discord.gif" width="20" valign="middle" alt="discord" /><a href="https://discord.gg/RJ3sx2dM8X">AI Craft</a> on Discord.
-  </li>
-  <li>
-    <img src="./emojis/folder.gif" width="30" valign="middle" alt="folder" /> <b>Most of my work lives at</b> <a href="https://t.me/StellaShowcase">@StellaShowcase</a>. Side projects and experiments included.
-  </li>
-  <li>
-    <img src="./emojis/chat.gif" width="30" valign="middle" alt="chat" /> <b>Ask me about</b> Python, PyTorch, LLMs, RAG, agents, MLOps. Notebook to production, done right.
-  </li>
-  <li>
-    <img src="./emojis/mail.gif" width="30" valign="middle" alt="mail" /> <b>Reach me at</b> <a href="mailto:nextblock.dev@gmail.com">nextblock.dev@gmail.com</a> or <a href="https://t.me/StellaRay777">@StellaRay777</a>. I reply.
-  </li>
-  <li>
-    &nbsp;<img src="./emojis/laugh.gif" width="22" valign="middle" alt="laugh" />&nbsp;&nbsp;<b>Fun fact:</b> Be rude to my chatbot and it starts answering like tech support from 2003.
-  </li>
-  <li>
-    <img src="./emojis/heart.gif" width="30" valign="middle" alt="folder" /> <b>Support me:</b> star <a href="https://github.com/apextechnicalc/apextechnicalc">this repo</a>, donate on <a href="https://nowpayments.io/donation/stellaray777" target="_blank" rel="noreferrer noopener">NOWPayments</a>.
-  </li>
-</ul>
+
+## 🚀 About Me
+I am dedicated to transforming ideas into reality with modern technologies and industry-leading methodologies. From building scalable web apps to developing decentralized blockchain systems and leveraging AI for smarter solutions, my focus is on creating impactful digital products.
+
+- 🧠 **AI**: Leveraging **NLP**, **Machine Learning**, and **Generative AI** to create intelligent applications.
+- 🔗 **Blockchain**: Building decentralized apps (**dApps**), smart contracts, and exploring Web3 technologies.
+- 💻 **Full Stack Development**: Combining cutting-edge frontend and backend technologies to deliver seamless user experiences.
 
 <table align="center">
   <tr>
